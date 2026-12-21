@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mercan Ölçek • Yazılım Geliştirici</title>
+<style>*{box-sizing:border-box}
+body{background:#f7f5ef;color:#192d2c;font:17px/1.55 Arial,sans-serif;margin:auto;width:min(90%,1160px)}
+header,nav,footer,.actions,article{display:flex;align-items:center;gap:28px}
+header,footer{justify-content:space-between;padding:24px 0;border-bottom:1px solid #aeb7af}
+strong{font-size:26px;letter-spacing:-2px}
+a,button{color:inherit;text-decoration:none;cursor:pointer}
+a:hover,button:hover,b,small,strong em{color:#ad4027}
+nav,footer,.actions{font-size:15px}
+section{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:6%;padding:64px 0;border-bottom:1px solid}
+svg{width:100%;display:block}
+small,b,code{font:14px/1.6 monospace}
+small{letter-spacing:2px}
+h1{font-size:clamp(68px,8.5vw,116px);line-height:.93;letter-spacing:-.07em;margin:24px 0}
+em{font-style:normal}
+p{color:#465653;max-width:550px}
+section p{max-width:460px;font-size:19px;margin:26px 0}
+.actions a{background:#193c38;color:white;padding:13px 20px}
+.actions a:hover{background:#a53e26}
+button{border:0;border-bottom:1px solid;background:none;padding:4px 0;font:inherit}
+h2{font-size:36px;letter-spacing:-1.6px;margin:48px 0 18px}
+article{border-top:1px solid #bcc4bb;padding:28px 0}
+article div{flex:1}
+h3{margin:0;font-size:24px}
+article p{margin:6px 0}
+article a{font-size:30px;padding:6px}
+footer{margin-top:46px;border-top:1px solid}
+footer a:first-child{margin-right:auto}
+@media(max-width:760px){
+nav,footer{gap:14px;font-size:14px}
+section{display:block;padding:36px 0}
+section p{font-size:17px}
+svg{margin-top:36px;max-height:300px;background:#e6e1d5}
+.actions{gap:16px;font-size:14px}
+.actions a{padding:12px}
+article,footer{flex-wrap:wrap;gap:10px}
+article div{flex-basis:82%}
+article code{margin-left:28px}
+article a{margin-left:auto}
+h2{font-size:30px}
+footer a:first-child{width:100%}}
+@media print{body{width:100%;font-size:10pt}body,em,small,b,p,code,footer a:first-child{color:black;background:white}header,svg,.actions,article>a{display:none}section{display:block}section,article,footer{padding:10px 0}section p{width:100%;max-width:none;font-size:12pt;margin:10px 0}h1{font-size:36pt;margin:10px 0}br{display:none}h2{font-size:17pt;margin:14px 0}h3{font-size:13pt}footer{margin-top:12px}article{break-inside:avoid}}
+</style>
+<header><strong>M<em>Ö.</em></strong><nav><a href="#projeler">Projeler</a><a href="#beceriler">Beceriler</a><a href="#iletisim">İletişim ↗</a></nav></header>
+<main>
+<section>
+<div><small> YAZILIM GELİŞTİRİCİ</small>
+<h1>Mercan<br> <em>Ölçek</em></h1>
+<p>Python, Go ve Java ile arka uç servisleri geliştiriyorum. API entegrasyonları ve Linux üzerinde çalışan ağ araçlarıyla ilgileniyorum.</p>
+<div class="actions"><a href="mailto:caky4546@gmail.com">E-posta gönder ↗</a><button onclick="window.print()">CV yazdır / PDF ↓</button></div>
+</div>
+<svg viewBox="0 0 480 480" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<rect width="480" height="480" fill="#e6e1d5"/>
+<circle cx="321" cy="134" r="80" fill="#d65d39"/>
+<path fill="#93aaa7" d="M0 304 166 138 370 342H0Z"/>
+<path fill="#48716e" d="M110 360 480 173V480H110Z"/>
+<path fill="#183f3b" d="M0 224Q172 224 354 480H0Z"/>
+<path fill="#f7f5ef" d="M480 304Q326 320 155 480H312Q344 397 480 304"/>
+</svg>
+</section>
+<h2 id="projeler">Seçili projeler<em>.</em></h2>
+<article><b>01</b><div><h3>NetScope</h3><p>Linux’ta ağ arayüzlerini, açık TCP ve UDP soketlerini ve kullanıcıları tek terminal ekranında izlemek için bir panel geliştirdim.</p></div><code>x86-64 Assembly · ncurses</code><a aria-label="NetScope kaynak kodu" href="https://github.com/MercanOlcek/ncurses-network-dashboard">↗</a></article>
+<article><b>02</b><div><h3>DocPulse</h3><p>Belgelerden çıkarılan metni Gemini ile özetleyen bir web uygulaması geliştirdim. API anahtarını sunucuda tutmak için istekleri FastAPI üzerinden yönlendirdim.</p></div><code>Python · FastAPI · Gemini</code><a aria-label="DocPulse kaynak kodu" href="https://github.com/MercanOlcek/docpulse.com">↗</a></article>
+<article><b>03</b><div><h3>Veri aktarım hesaplayıcısı</h3><p>Dosya boyutu ve bağlantı hızına göre tahmini aktarım süresini hesaplayan bir Streamlit aracı hazırladım.</p></div><code>Python · Streamlit</code><a aria-label="Hesaplayıcı kaynak kodu" href="https://github.com/MercanOlcek/trans-portfolio">↗</a></article>
+<h2 id="beceriler">Teknik beceriler<em>.</em></h2>
+<p>Sunucu ve API geliştirme</p><code>Python · Go · Java · FastAPI · Uvicorn</code>
+<p>Arayüz ve sistem araçları</p><code>HTML · CSS · Streamlit · Linux · ncurses · ngrok</code>
+</main>
+<footer id="iletisim"><a href="mailto:caky4546@gmail.com">caky4546@gmail.com ↗</a><a href="https://github.com/MercanOlcek">GitHub ↗</a><a href="https://gitlab.com/caky4546">GitLab ↗</a></footer>
+</html>
